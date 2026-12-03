@@ -38,7 +38,7 @@ export type MarkupKind = 'plaintext' | 'markdown';
  * Here is an example how such a string can be constructed using
  * JavaScript / TypeScript:
  * ```typescript
- * let markdown: MarkdownContent = {
+ * let markdown: MarkupContent = {
  * 	kind: MarkupKind.Markdown,
  * 	value: [
  * 		'# Header',
