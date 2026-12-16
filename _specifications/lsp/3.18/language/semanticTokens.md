@@ -177,6 +177,19 @@ The delta is now expressed on these number arrays without any form of interpreta
 
 Semantic token edits behave conceptually like [text edits](#textEditArray) on documents: if an edit description consists of n edits, all n edits are based on the same state Sm of the number array. They will move the number array from state Sm to Sm+1. A client applying the edits must not assume that they are sorted. An easy algorithm to apply them to the number array is to sort the edits and apply them from the back to the front of the number array.
 
+_Overlapping tokens_
+
+Suppose the client sets `overlappingTokenSupport` to `true` and the first line of a file is `print('Hi $name');`. The server can report both the string `'Hi $name'` and the variable `$name` inside it.
+
+Using `tokenTypes: ['string', 'variable']` and no modifiers, the two tokens are encoded as follows:
+
+```typescript
+// string       variable
+[  0,6,10,0,0,  0,4,5,1,0 ]
+```
+
+Counting from zero, the string starts at character 6 and the variable starts at character 10. On the same line, `deltaStart` measures the distance between the two starts, so the variable's `deltaStart` is `10 - 6 = 4`.
+
 _Client Capability_:
 
 The following client capabilities are defined for semantic token requests sent from the client to the server:
