@@ -44,6 +44,7 @@ index: 1
 | [Bazel](https://bazel.build/) | [withered-magic](https://github.com/withered-magic) | [starpls](https://github.com/withered-magic/starpls) | Rust |
 | [Bicep](https://github.com/azure/bicep) | MS | [Bicep](https://github.com/azure/bicep) | C# |
 | [BitBake](https://docs.yoctoproject.org/bitbake/) | [The Yocto Project](https://github.com/yoctoproject) | [BitBake Language Server](https://github.com/yoctoproject/vscode-bitbake/tree/staging/server) | TypeScript |
+| [Blyx](https://www.blyx-lang.space/) | [Rahul Chaube](https://github.com/Rahulchaube1) | [Blyx Language Server](https://github.com/Rahulchaube1/blyxxxx/blob/blyx-main/compiler/blyxc/src/language_server.rs) | Rust |
 | BrightScript/BrighterScript | [RokuCommunity](https://github.com/RokuCommunity) | [brighterscript](https://github.com/rokucommunity/brighterscript) | TypeScript |
 | C# | MS | [Roslyn Language Server](https://github.com/dotnet/roslyn/tree/main/src/LanguageServer/roslyn-language-server) | C# |
 | C# | [OmniSharp](https://www.omnisharp.net/) | [omnisharp-roslyn](https://github.com/OmniSharp/omnisharp-roslyn) | C# |
