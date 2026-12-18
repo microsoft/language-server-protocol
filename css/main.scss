@@ -71,6 +71,38 @@ table.table-responsive.table-bordered {
 	}
 }
 
+// Phones: wide tables scroll inside their own box instead of widening the
+// page. This also overrides the display: table above, which is only needed on
+// wider screens for the sticky header.
+@media (max-width: 767.98px) {
+	table,
+	table.table-responsive.table-bordered {
+		display: block;
+		max-width: 100%;
+		overflow-x: auto;
+	}
+
+	// A sticky header inside the scroll box would be pushed down over the
+	// first row, so it stays in the flow here.
+	table.table-responsive.table-bordered thead > tr > th {
+		position: static;
+	}
+}
+
+// Long unbreakable identifiers (capability paths, method names, type names)
+// may wrap.
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li,
+code.highlighter-rouge {
+	overflow-wrap: break-word;
+}
+
 .toc {
 	font-size: 85%
 }
