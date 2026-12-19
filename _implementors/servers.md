@@ -165,7 +165,7 @@ index: 1
 | [LaTeX](https://www.latex-project.org/)| [Eric Förster](https://github.com/efoerster) | [texlab](https://github.com/efoerster/texlab) | Rust |
 | [Lateralus](https://github.com/bad-antics/lateralus-lang) | [bad-antics](https://github.com/bad-antics) | [lateralus-lang](https://github.com/bad-antics/lateralus-lang) | Python |
 | [Lean4](https://lean-lang.org/) | [leanprover](https://github.com/leanprover) | [Language Server](https://github.com/leanprover/lean4/tree/master/src/Lean/Server) | Lean4 |
-| [Lispex](https://www.lispex.com) | [STUDIO HAZE](https://github.com/studiohaze) | [Lispex (`lispex lsp`)](https://github.com/studiohaze/lispex) | Rust |
+| [Lispex](https://www.lispex.com) | [STUDIO HAZE](https://github.com/studiohaze) | [Lispex (`lispex lsp`)](https://www.lispex.com/en/docs/reference/cli#connect-an-editor) | Rust |
 | [Lox](https://craftinginterpreters.com/appendix-i.html) | [Ajeet D'Souza](https://github.com/ajeetdsouza) | [loxcraft](https://github.com/ajeetdsouza/loxcraft) | Rust |
 | LPC | [John Chmura](https://github.com/jlchmura/) | [lpc-language-server](https://github.com/jlchmura/lpc-language-server) | TypeScript |
 | [Lua](https://www.lua.org/)| [Kyle McLamb](https://github.com/Alloyed) | [lua-lsp](https://github.com/Alloyed/lua-lsp) | Lua |
@@ -305,7 +305,7 @@ index: 1
 | [Tibbo Basic](https://docs.tibbo.com/taiko/) | [Tibbo](https://tibbo.com) | [tibbo-basic](https://github.com/tibbotech/tibbo-basic) | Tibbo Basic |
 | [TOML](https://toml.io/) | [Ferenc Tamás and contributors](https://github.com/tamasfe/taplo/graphs/contributors) | [Taplo](https://github.com/tamasfe/taplo) | Rust |
 | [TOML](https://toml.io/) | [yassun7010](https://github.com/yassun7010) | [Tombi](https://github.com/tombi-toml/tombi) | Rust |
-| [Topaz](https://topaz.ooo) | [STUDIO HAZE](https://github.com/studiohaze) | [Topaz (`topaz lsp`)](https://github.com/studiohaze/topaz) | Rust |
+| [Topaz](https://topaz.ooo) | [STUDIO HAZE](https://github.com/studiohaze) | [Topaz (`topaz lsp`)](https://topaz.ooo/en/docs/toolchain/overview#use-the-compiler-in-your-editor) | Rust |
 | [Trino SQL](https://trino.io) | [Rocket Boosters](https://gitlab.com/rocket-boosters) | [trinols](https://gitlab.com/rocket-boosters/trinols) | TypeScript |
 | [TTCN-3](http://www.ttcn-3.org) | [Nokia](https://www.nokia.com) | [ntt](https://github.com/nokia/ntt) | Go |
 | [TTCN-3](http://www.ttcn-3.org) | [Eclipse Titan](https://projects.eclipse.org/projects/tools.titan) | [Titan Language Server](https://gitlab.eclipse.org/eclipse/titan/titan.language-server) | Java |
