@@ -306,6 +306,7 @@ index: 1
 | [TOML](https://toml.io/) | [Ferenc Tamás and contributors](https://github.com/tamasfe/taplo/graphs/contributors) | [Taplo](https://github.com/tamasfe/taplo) | Rust |
 | [TOML](https://toml.io/) | [yassun7010](https://github.com/yassun7010) | [Tombi](https://github.com/tombi-toml/tombi) | Rust |
 | [Topaz](https://topaz.ooo) | [STUDIO HAZE](https://github.com/studiohaze) | [Topaz (`topaz lsp`)](https://github.com/studiohaze/topaz) | Rust |
+| [Traefik](https://traefik.io/traefik/) | [Juan Torchia](https://github.com/JuanTorchia) | [traefik-language-server](https://github.com/JuanTorchia/gmm-traefik-vscode#other-editors) | TypeScript |
 | [Trino SQL](https://trino.io) | [Rocket Boosters](https://gitlab.com/rocket-boosters) | [trinols](https://gitlab.com/rocket-boosters/trinols) | TypeScript |
 | [TTCN-3](http://www.ttcn-3.org) | [Nokia](https://www.nokia.com) | [ntt](https://github.com/nokia/ntt) | Go |
 | [TTCN-3](http://www.ttcn-3.org) | [Eclipse Titan](https://projects.eclipse.org/projects/tools.titan) | [Titan Language Server](https://gitlab.eclipse.org/eclipse/titan/titan.language-server) | Java |
